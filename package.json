@@ -1,1 +1,28 @@
 
+{
+  "name": "nivora",
+  "version": "0.1.0",
+  "description": "Nivora desktop browser",
+  "main": "main.js",
+  "author": "Nivora",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.nivora.browser",
+    "productName": "Nivora",
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}
