@@ -1,1 +1,41 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nivora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="toolbar">
+
+    <div class="brand">
+      <span class="logo">N</span>
+      <span>Nivora</span>
+    </div>
+
+    <div class="navigation">
+      <button id="back" title="Back">‹</button>
+      <button id="forward" title="Forward">›</button>
+      <button id="reload" title="Reload">⟳</button>
+    </div>
+
+    <form id="address-form">
+      <input
+        id="address"
+        type="text"
+        placeholder="Search Google or enter an address"
+        autocomplete="off"
+        spellcheck="false"
+      >
+      <button type="submit">↵</button>
+    </form>
+
+  </header>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
+
