@@ -2,9 +2,10 @@
 {
   "name": "nivora",
   "version": "0.1.0",
-  "description": "Nivora desktop browser",
+  "description": "Nivora Web Browser",
   "main": "main.js",
   "author": "Nivora",
+  "license": "MIT",
   "scripts": {
     "start": "electron .",
     "build": "electron-builder --win --publish never"
@@ -16,16 +17,13 @@
   "build": {
     "appId": "com.nivora.browser",
     "productName": "Nivora",
-    "compression": "store",
-  "nsis": {
-    "oneClick": true,
-    "perMachine": false,
-    "allowToChangeInstallationDirectory": true,
-    "createDesktopShortcut": true,
-    "createStartMenuShortcut": true
-  }
+    "directories": {
+      "output": "dist"
+    },
     "win": {
-      "target": "nsis"
+      "target": [
+        "nsis"
+      ]
     },
     "nsis": {
       "oneClick": true,
