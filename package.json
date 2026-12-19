@@ -16,6 +16,14 @@
   "build": {
     "appId": "com.nivora.browser",
     "productName": "Nivora",
+    "compression": "store",
+  "nsis": {
+    "oneClick": true,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true
+  }
     "win": {
       "target": "nsis"
     },
